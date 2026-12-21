@@ -125,6 +125,7 @@ a{color:inherit}
 .brands{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;margin-top:44px}
 .brand{width:132px;height:132px;border-radius:50%;border:2px solid #333;display:grid;place-items:center;text-align:center;padding:14px;font:700 15px/1.2 "Space Grotesk",sans-serif;background:var(--panel)}
 .brand:nth-child(odd){border-color:var(--red)}
+a.brand{text-decoration:none}a.brand:hover{background:#1a0808}
 </style>
 <section class="pg" id="brands">
   <div class="wrap">
@@ -194,9 +195,10 @@ const facts=[
 const vids=[
  ["CM","Cinemattes","Desk mat · Paid ad","https://youtube.com/shorts/xGD43tzwvWM"],
  ["HC","Hair n Co. Beauty Store","Beauty retail · Reel","https://youtube.com/shorts/t2eB61QV_B8"],
- ["FF","Firefly Fabrication","Food trucks and trailers · Social ad","https://www.youtube.com/shorts/GtBdR4RVajY"]
+ ["FF","Firefly Fabrication","Food trucks and trailers · Social ad","https://www.youtube.com/shorts/GtBdR4RVajY"],
+ ["FW","Frontera Wines","Wine · Instagram reel","https://www.instagram.com/reel/DUrIRPRERPF/"]
 ];
-const brands=["Cinemattes","Hair n Co. Beauty Store","Firefly Fabrication","Frontera Wines"];
+const brands=vids.map(v=>[v[1],v[3]]);
 const svc=[
  ["UGC video scripting, filming and editing",["Concept and script","Product showcasing and unboxing","Demonstrations and tutorials","Hook and CTA variations","Color grading"]],
  ["Add ons",["Usage rights for paid ads","Raw footage","Aspect ratio resizing","Extra hooks and CTAs"]],
@@ -205,7 +207,7 @@ const svc=[
 const $=id=>document.getElementById(id);
 $('facts').innerHTML=facts.map(f=>`<li>${f}</li>`).join('');
 $('vids').innerHTML=vids.map(([c,b,s,u])=>`<a class="vid" href="${u}"><div class="f"><span class="chip">${c}</span><span class="play"><i></i></span></div><b>${b}</b><span>${s}</span></a>`).join('');
-$('brandlist').innerHTML=brands.map(b=>`<div class="brand">${b}</div>`).join('');
+$('brandlist').innerHTML=brands.map(([b,u])=>`<a class="brand" href="${u}">${b}</a>`).join('');
 $('svc').innerHTML=svc.map(([h,l])=>`<div class="box"><h3>${h}</h3><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
 }
 </script>
