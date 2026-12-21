@@ -104,9 +104,7 @@ a{color:inherit}
       </div>
       <div>
         <p class="hint">Tap play to see my content style</p>
-        <a class="phone" href="https://youtube.com/shorts/xGD43tzwvWM">
-          <span class="play"><i></i><b>Cinemattes ad</b><small>Watch on YouTube</small></span>
-        </a>
+        <div class="phone"><iframe src="https://www.youtube.com/embed/xGD43tzwvWM?rel=0&playsinline=1&modestbranding=1" title="Cinemattes ad" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:18px"></iframe></div>
       </div>
     </div>
   </div>
@@ -115,11 +113,14 @@ a{color:inherit}
 <style>
 .vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:22px;margin-top:44px}
 .vid{text-decoration:none;display:grid;gap:12px;text-align:center}
-.vid .f{position:relative;aspect-ratio:9/16;border-radius:20px;border:6px solid #1b1b1b;background:radial-gradient(120% 80% at 30% 15%,#2a1212 0,#0b0b0b 65%);display:grid;place-items:center}
+.vid .f{position:relative;aspect-ratio:9/16;overflow:hidden;border-radius:20px;border:6px solid #1b1b1b;background:radial-gradient(120% 80% at 30% 15%,#2a1212 0,#0b0b0b 65%);display:grid;place-items:center}
 .vid:hover .f{border-color:var(--red)}
 .vid .chip{position:absolute;top:-12px;left:-12px;width:52px;height:52px;border-radius:50%;background:var(--red);display:grid;place-items:center;font:700 15px "Space Grotesk",sans-serif;color:#fff;border:3px solid #000}
 .vid b{font:700 17px "Space Grotesk",sans-serif}
 .vid span{color:var(--mute);font-size:14px;margin-top:-8px}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:14px;background:#000}
+.vid .chip{z-index:2}.vid .f{overflow:visible}
+.vid a.w{color:var(--red);font:500 14px "Space Grotesk",sans-serif;text-decoration:none}
 </style>
 <section class="pg" id="examples">
   <div class="wrap">
@@ -213,7 +214,9 @@ const svc=[
 ];
 const $=id=>document.getElementById(id);
 $('facts').innerHTML=facts.map(f=>`<li>${f}</li>`).join('');
-$('vids').innerHTML=vids.map(([c,b,s,u])=>`<a class="vid" href="${u}"><div class="f"><span class="chip">${c}</span><span class="play"><i></i></span></div><b>${b}</b><span>${s}</span></a>`).join('');
+const emb=u=>{const y=u.match(/shorts\/([\w-]+)/);if(y)return`https://www.youtube.com/embed/${y[1]}?rel=0&playsinline=1&modestbranding=1`;const i=u.match(/reel\/([\w-]+)/);return i?`https://www.instagram.com/reel/${i[1]}/embed`:u};
+const site=u=>u.includes('instagram')?'Instagram':'YouTube';
+$('vids').innerHTML=vids.map(([c,b,s,u])=>`<div class="vid"><div class="f"><span class="chip">${c}</span><iframe src="${emb(u)}" title="${b}" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div><b>${b}</b><span>${s}</span><a class="w" href="${u}">Watch on ${site(u)}</a></div>`).join('');
 $('brandlist').innerHTML=brands.map(([b,u])=>`<a class="brand" href="${u}">${b}</a>`).join('');
 $('svc').innerHTML=svc.map(([h,l])=>`<div class="box"><h3>${h}</h3><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
 }
