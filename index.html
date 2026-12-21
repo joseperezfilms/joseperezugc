@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jose Perez UGC portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#000;--ink:#f4f1ec;--mute:#a7a29b;--line:#262626;--red:#E01A1A;--panel:#0e0e0e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.05;margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font:700 15px "Space Grotesk",sans-serif;text-decoration:none}
+.btn.p{background:var(--red);color:#fff}.btn.s{border:1px solid #444}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0;font:700 15px "Space Grotesk",sans-serif}
+nav span{color:var(--mute);font-weight:500}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:48px;align-items:center;padding:40px 0 72px}
+.hero h1{font-size:clamp(36px,5.4vw,60px);font-weight:800}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero p{color:var(--mute);font-size:17px;max-width:34em;margin:20px 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.mon{position:relative;aspect-ratio:16/10;background:radial-gradient(120% 90% at 30% 20%,#2a1212 0,#0b0b0b 60%);border:10px solid #161616;border-radius:14px;box-shadow:0 30px 80px #000}
+.mon .fl{position:absolute;inset:14% 10%;border:1px dashed #ffffff40}
+.mon .hud{position:absolute;left:0;right:0;display:flex;justify-content:space-between;padding:10px 14px;font:500 13px "Space Grotesk",sans-serif;color:#e8e8e8}
+.mon .top{top:0}.mon .bot{bottom:0}
+.rec{color:var(--red)}.rec::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--red);margin-right:6px;animation:b 1.2s infinite}
+@keyframes b{50%{opacity:.2}}
+.mon a{position:absolute;inset:0;display:grid;place-items:center;text-decoration:none}
+.play{display:grid;place-items:center;gap:12px;text-align:center}
+.play i{width:76px;height:76px;border-radius:50%;background:var(--red);display:grid;place-items:center}
+.play i::after{content:"";border-left:22px solid #fff;border-top:13px solid transparent;border-bottom:13px solid transparent;margin-left:6px}
+.play b{font:700 16px "Space Grotesk",sans-serif}
+.play small{color:#cfcfcf;font-size:13px}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);gap:32px;padding-top:16px}}
+</style>
+<header class="wrap">
+  <nav><div>Jose Perez</div><span>#ShotbyaHuman</span></nav>
+  <section class="hero">
+    <div>
+      <h1>UGC for brands that <em>filmmakers</em> actually use</h1>
+      <p>I'm a filmmaker with 15+ years behind the camera. I make product content for gear, workspace and creator brands, shot the way filmmakers shoot.</p>
+      <div class="cta">
+        <a class="btn p" href="#contact">Work with me</a>
+        <a class="btn s" href="#featured">See the Cinemattes ad</a>
+      </div>
+    </div>
+    <div class="mon" aria-label="Cinemattes ad by Jose Perez">
+      <div class="fl"></div>
+      <div class="hud top"><span class="rec">REC</span><span>Cinemattes ad</span></div>
+      <div class="hud bot"><span>The Cinematte</span><span>@joseperezfilms</span></div>
+      <a href="https://youtube.com/shorts/xGD43tzwvWM">
+        <span class="play"><i></i><b>Play the Cinemattes ad</b><small>Watch on YouTube</small></span>
+      </a>
+    </div>
+  </section>
+</header>
+
+<style>
+.feat{background:var(--red);color:#fff;padding:72px 0}
+.feat .g{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:start}
+.feat h2{font-size:clamp(32px,4.4vw,52px)}
+.feat p{font-size:17px;margin:18px 0 0;max-width:36em}
+.facts{display:grid;gap:2px;background:#ffffff40;border-radius:12px;overflow:hidden}
+.facts div{background:#c01414;padding:18px 20px}
+.facts dt{font:500 13px "Space Grotesk",sans-serif;opacity:.85}
+.facts dd{margin:4px 0 0;font:700 19px "Space Grotesk",sans-serif}
+.feat .cta{margin-top:26px}
+.feat .btn.p{background:#000}.feat .btn.s{border-color:#fff}
+@media(max-width:860px){.feat .g{grid-template-columns:minmax(0,1fr);gap:32px}}
+</style>
+<section class="feat" id="featured">
+  <div class="wrap g">
+    <div>
+      <h2>Featured: Cinemattes</h2>
+      <p>Cinemattes makes premium desk mats designed for filmmakers. My video is running as one of their ads and is featured on the Cinemattes homepage.</p>
+      <div class="cta">
+        <a class="btn p" href="https://youtube.com/shorts/xGD43tzwvWM">Watch the ad on YouTube</a>
+        <a class="btn s" href="https://cinemattes.com/">See it on cinemattes.com</a>
+      </div>
+    </div>
+    <dl class="facts">
+      <div><dt>Brand</dt><dd>Cinemattes</dd></div>
+      <div><dt>Product</dt><dd>The Cinematte desk mat</dd></div>
+      <div><dt>Use</dt><dd>Paid ad and homepage feature</dd></div>
+      <div><dt>Creator credit</dt><dd>@joseperezfilms</dd></div>
+    </dl>
+  </div>
+</section>
+
+<style>
+.sec{padding:80px 0;border-bottom:1px solid var(--line)}
+.sec h2{font-size:clamp(30px,4vw,46px);max-width:18em}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-top:36px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px}
+.card h3{font:700 20px "Space Grotesk",sans-serif}
+.card p{color:var(--mute);margin:8px 0 0}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.tags span{border:1px solid #333;border-radius:999px;padding:8px 16px;font:500 14px "Space Grotesk",sans-serif}
+</style>
+<style>
+.shorts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px;margin-top:32px}
+.sh{position:relative;aspect-ratio:9/16;border-radius:14px;background:radial-gradient(120% 80% at 30% 15%,#2a1212 0,#0b0b0b 65%);border:1px solid var(--line);display:grid;place-items:center;text-decoration:none}
+.sh:hover{border-color:var(--red)}
+.sh:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.sh small{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:var(--mute);font:500 13px "Space Grotesk",sans-serif}
+</style>
+<section class="sec" id="shorts">
+  <div class="wrap">
+    <h2>More of my shorts</h2>
+    <div class="shorts">
+      <a class="sh" href="https://youtube.com/shorts/xGD43tzwvWM"><span class="play"><i></i><b>Cinemattes ad</b></span><small>Watch on YouTube</small></a>
+      <a class="sh" href="https://youtube.com/shorts/t2eB61QV_B8"><span class="play"><i></i><b>Hair n Co. Beauty Store reel</b></span><small>Watch on YouTube</small></a>
+      <a class="sh" href="https://www.youtube.com/shorts/GtBdR4RVajY"><span class="play"><i></i><b>Firefly Fabrication social ad</b></span><small>Watch on YouTube</small></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <h2>What I make for brands</h2>
+    <div class="cards" id="make"></div>
+    <div class="tags" id="spaces" aria-label="Brand categories"></div>
+  </div>
+</section>
+
+<style>
+.why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:48px}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.stat{border-top:2px solid var(--red);padding-top:14px}
+.stat b{display:block;font:800 clamp(28px,3.6vw,40px) "Playfair Display",serif}
+.stat span{color:var(--mute);font-size:15px}
+.clients{margin-top:32px;color:var(--mute)}
+.clients strong{color:var(--ink)}
+@media(max-width:860px){.why{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec">
+  <div class="wrap why">
+    <div>
+      <h2>A filmmaker, not just a creator</h2>
+      <p style="color:var(--mute);margin-top:18px">I started on a Nikon D3100 in 2011 and shoot today on a Sony FX2. Everything I make is #ShotbyaHuman.</p>
+      <p class="clients"><strong>Clients and credits:</strong> Cinemattes, Hair n Co. Beauty Store, Firefly Fabrication, Frontera Wines, UFC and Zuffa</p>
+    </div>
+    <div class="stats" id="stats"></div>
+  </div>
+</section>
+
+<style>
+.contact{padding:88px 0;text-align:center}
+.contact h2{font-size:clamp(34px,5vw,58px)}
+.contact p{color:var(--mute);max-width:32em;margin:18px auto 30px}
+.contact .cta{justify-content:center}
+.lines{display:grid;gap:6px;margin-top:30px;font:500 15px "Space Grotesk",sans-serif;color:var(--mute)}
+footer{border-top:1px solid var(--line);padding:22px 0;color:var(--mute);font-size:14px;text-align:center}
+</style>
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Let's make your next ad</h2>
+    <p>Building something for filmmakers, editors or creators? Send me your product and what you need.</p>
+    <div class="cta">
+      <a class="btn p" href="mailto:joseperezfilms@gmail.com?subject=UGC%20inquiry">Email me</a>
+      <a class="btn s" href="https://www.instagram.com/joseperezfilms/">Instagram</a>
+      <a class="btn s" href="https://www.joseperezfilms.com/">joseperezfilms.com</a>
+    </div>
+    <div class="lines">
+      <span>joseperezfilms@gmail.com</span>
+      <span>661 299 8521</span>
+      <span>@joseperezfilms</span>
+    </div>
+  </div>
+</section>
+<footer>Jose Perez · Santa Clarita, CA · #ShotbyaHuman</footer>
+
+<script>
+{
+const make=[
+ ["Product ads","Short vertical ads ready to run as paid creative, like my Cinemattes spot"],
+ ["Setup and workspace","Desk, edit bay and studio content that shows your product where creators work"],
+ ["Gear in use","Your product on a real shoot, from prep to final frame"],
+ ["Graded and finished","Shot on cinema cameras and color graded, so it matches your brand"]
+];
+const spaces=["Camera accessories","Desk and workspace","Editing and color tools","Lighting","Bags and cases","Creator software"];
+const stats=[
+ ["15+","years behind the camera"],
+ ["9","platforms streaming my feature documentary, including Tubi and Amazon Prime"],
+ ["Paramount+","and Netflix stream UFC documentaries I worked on"],
+ ["2","of my films screened at Laemmle Theatres in Newhall"]
+];
+document.getElementById('make').innerHTML=make.map(([h,p])=>`<div class="card"><h3>${h}</h3><p>${p}</p></div>`).join('');
+document.getElementById('spaces').innerHTML=spaces.map(s=>`<span>${s}</span>`).join('');
+document.getElementById('stats').innerHTML=stats.map(([b,s])=>`<div class="stat"><b>${b}</b><span>${s}</span></div>`).join('');
+}
+</script>
+</body>
+</html>
