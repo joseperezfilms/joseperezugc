@@ -38,6 +38,8 @@ a{color:inherit}
 .arch .hud{position:absolute;left:0;right:0;display:flex;justify-content:space-between;padding:14px 18px;font:500 13px "Space Grotesk",sans-serif;color:#ddd}
 .arch .hud.t{top:44%}.arch .hud.b{bottom:0}
 .arch .fl{position:absolute;inset:22% 14% 12%;border:1px dashed #ffffff40}
+.arch img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.arch .hud.b{background:linear-gradient(transparent,#000c)}
 .arch .mono{position:absolute;inset:0;display:grid;place-items:center;font:800 88px "Playfair Display",serif;color:#ffffff1f}
 .loc{text-align:center;color:var(--mute);font:500 14px "Space Grotesk",sans-serif;margin-top:16px}
 .meet{text-align:center}
@@ -52,11 +54,9 @@ a{color:inherit}
 </style>
 <header class="wrap cover">
   <div>
-    <div class="arch" aria-hidden="true">
-      <div class="mono">JP</div>
-      <div class="fl"></div>
-      <div class="hud t"><span class="rec">REC</span><span>Sony FX2</span></div>
-      <div class="hud b"><span>#ShotbyaHuman</span><span>@joseperezfilms</span></div>
+    <div class="arch">
+      <img src="jose.jpg" alt="Jose Perez">
+      <div class="hud b"><span class="rec">REC</span><span>@joseperezfilms</span></div>
     </div>
     <div class="loc">Based in Santa Clarita, CA</div>
   </div>
@@ -159,11 +159,9 @@ footer{border-top:1px solid var(--line);padding:22px 0;color:var(--mute);font-si
 @media(max-width:860px){.end{grid-template-columns:minmax(0,1fr);gap:36px}}
 </style>
 <section class="wrap end" id="contact">
-  <div class="arch" aria-hidden="true">
-    <div class="mono">JP</div>
-    <div class="fl"></div>
-    <div class="hud t"><span class="rec">REC</span><span>Take 1</span></div>
-    <div class="hud b"><span>Santa Clarita, CA</span><span>@joseperezfilms</span></div>
+  <div class="arch">
+    <img src="jose.jpg" alt="Jose Perez">
+    <div class="hud b"><span class="rec">REC</span><span>Santa Clarita, CA</span></div>
   </div>
   <div class="meet">
     <h2>Let's kick off a <span>great partnership</span></h2>
