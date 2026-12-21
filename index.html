@@ -201,7 +201,7 @@ const facts=[
  "Everything I make is #ShotbyaHuman"
 ];
 const vids=[
- ["CM","Cinemattes","Desk mat · Paid ad","https://youtube.com/shorts/xGD43tzwvWM"],
+ ["CM","Cinemattes","Desk mat · Paid ad","https://youtube.com/shorts/xGD43tzwvWM","https://www.tiktok.com/t/ZPFmj2aCe/"],
  ["HC","Hair n Co. Beauty Store","Beauty retail · Reel","https://youtube.com/shorts/t2eB61QV_B8"],
  ["FF","Firefly Fabrication","Food trucks and trailers · Social ad","https://www.youtube.com/shorts/GtBdR4RVajY"],
  ["FW","Frontera Wines","Wine · Instagram reel","https://www.instagram.com/reel/DUrIRPRERPF/"]
@@ -216,7 +216,7 @@ const $=id=>document.getElementById(id);
 $('facts').innerHTML=facts.map(f=>`<li>${f}</li>`).join('');
 const emb=u=>{const y=u.match(/shorts\/([\w-]+)/);if(y)return`https://www.youtube.com/embed/${y[1]}?rel=0&playsinline=1&modestbranding=1`;const i=u.match(/reel\/([\w-]+)/);return i?`https://www.instagram.com/reel/${i[1]}/embed`:u};
 const site=u=>u.includes('instagram')?'Instagram':'YouTube';
-$('vids').innerHTML=vids.map(([c,b,s,u])=>`<div class="vid"><div class="f"><span class="chip">${c}</span><iframe src="${emb(u)}" title="${b}" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div><b>${b}</b><span>${s}</span><a class="w" href="${u}">Watch on ${site(u)}</a></div>`).join('');
+$('vids').innerHTML=vids.map(([c,b,s,u,t])=>`<div class="vid"><div class="f"><span class="chip">${c}</span><iframe src="${emb(u)}" title="${b}" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div><b>${b}</b><span>${s}</span><a class="w" href="${u}">Watch on ${site(u)}</a>${t?`<a class="w" href="${t}">Watch on TikTok</a>`:''}</div>`).join('');
 $('brandlist').innerHTML=brands.map(([b,u])=>`<a class="brand" href="${u}">${b}</a>`).join('');
 $('svc').innerHTML=svc.map(([h,l])=>`<div class="box"><h3>${h}</h3><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
 }
